@@ -1,4 +1,4 @@
-# Salesforce Metadata Comparator
+# Salesforce Metadata Compare Tool
 
 This extension is to compare Salesforce metadata across orgs and sandboxes directly from VS Code.
 
