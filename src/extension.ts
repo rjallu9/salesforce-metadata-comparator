@@ -19,7 +19,7 @@ export function activate(context: vscode.ExtensionContext) {
 	const disposable = vscode.commands.registerCommand('salesforce-meta-data-comparator.build', () => {
 			const panel = vscode.window.createWebviewPanel(
 				'packageBuilder',
-				'Salesforce Metadata Comparator',
+				'Salesforce Metadata Compare Tool',
 				vscode.ViewColumn.One,
 				{ enableScripts: true, retainContextWhenHidden: true }
 			);
@@ -649,7 +649,7 @@ function getWebviewContent(basedpath:string, scriptUri:vscode.Uri, cssUri:vscode
 			<body>	
 				<div style="margin: 20px;">
 					<div style="display:flex;justify-content: space-between;align-items: center;">	
-						<h1>Salesforce Metadata Comparator</h1>		
+						<h1>Salesforce Metadata Compare Tool</h1>		
 						<a href="https://github.com/rjallu9/salesforce-metadata-comparator/issues" title="Report issue" style="height"25px;">
 							<svg width="25px" height="25px" viewBox="0 0 36 36" version="1.1"  preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 								<circle cx="18" cy="18" r="14" fill="#0078d4"/>

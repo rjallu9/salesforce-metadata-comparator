@@ -1,6 +1,6 @@
 {
   "name": "salesforce-meta-data-comparator",
-  "displayName": "Salesforce Meta-Data Comparator",
+  "displayName": "Salesforce Metadata Compare Tool",
   "description": "This extension is to compare Salesforce metadata across orgs and sandboxes directly from VS Code.",
   "publisher": "RamuJallu",
   "repository": "https://github.com/rjallu9/salesforce-metadata-comparator",
@@ -8,7 +8,7 @@
     "url": "https://github.com/rjallu9/salesforce-metadata-comparator/issues"
   },
   "license": "BSD-3-Clause",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "icon": "logo.png",
   "keywords": [
     "sfdx",

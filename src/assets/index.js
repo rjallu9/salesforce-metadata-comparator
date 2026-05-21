@@ -404,7 +404,7 @@ $(document).ready(function () {
         });
 
         $('.all-row-chk').prop('checked', $('#availabletable').DataTable().data().length === selectedComps.size);
-        $('#compare').prop('disabled', selectedComps.size === 0 && $('#dest-org-field').val() !== '');
+        $('#compare').prop('disabled', selectedComps.size === 0 || $('#dest-org-field').val() === '');
 
         $('.selected').text('Selected ('+selectedComps.size+')');   
         $('#selectedtable').DataTable().clear().rows.add(Array.from(selectedComps.values())).draw(); 
